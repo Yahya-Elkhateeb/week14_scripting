@@ -1,0 +1,10 @@
+a = ['ertug','hamza','x','y']
+
+for (let i = 0; i < a.length;i++){
+	console.log(a[i]);
+	alert(i);
+
+	if(a[i] == 'ertug'){console.log("name is ertug")}
+	else if(a[i] == 'hamza'){console.log("name is hamza")}
+	else{console.log("name isn't important")}
+}
